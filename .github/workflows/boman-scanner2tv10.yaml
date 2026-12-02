@@ -29,4 +29,4 @@ jobs:
         # run: sudo boman-cli-uat -a run -u https://qa.boman.ai -at a227c43b-5079-46f4-adc1-e4ee5508d71c -ct 48bbf89e-b5c7-419e-8f56-6f00b53a6a86
         # run: sudo boman-cli-uat -a run -u https://qa.boman.ai -at "$APP" -ct "$USER"
         # run: sudo boman-cli-uat -a run  -u https://qa.boman.ai -config boman-testmail10.yaml
-        run: sudo boman-cli-uat -a run -u https://qa.boman.ai -at 10b3d772-328c-4ae3-afc0-26eaa844d062 -ct b93b0db3-ed63-4dac-85c4-19d7b99d716e
+        run: sudo boman-cli-uat -a run -u https://qa.boman.ai -at a227c43b-5079-46f4-adc1-e4ee5508d71c -ct b93b0db3-ed63-4dac-85c4-19d7b99d716e
